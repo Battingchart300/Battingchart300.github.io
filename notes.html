@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Notes — BattingChart300</title>
+    <meta name="description" content="Short notes by BattingChart300 — how things were built and what I learned." />
+    <meta property="og:title" content="Notes — BattingChart300" />
+    <meta property="og:description" content="Short notes by BattingChart300 — how things were built and what I learned." />
+    <meta property="og:image" content="https://battingchart300.github.io/pts-profile-1000.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://battingchart300.github.io/notes.html" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/png" href="pts-profile-1000.png" />
+    <noscript><style>.reveal{opacity:1 !important;transform:none !important}</style></noscript>
+</head>
+<body>
+    <!-- HEADER (Notes active) -->
+    <header class="header" id="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo" aria-label="PTS Home">
+                <img src="pts-profile-1000.png" alt="PTS logo" class="logo-img" />
+                PTS
+            </a>
+
+            <nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
+                <a href="index.html" data-nav>Home</a>
+                <a href="about.html" data-nav>About</a>
+                <a href="what-i-do.html" data-nav>What I Do</a>
+                <a href="projects.html" data-nav>Projects</a>
+                <a href="links.html" data-nav>Links</a>
+                <a href="notes.html" class="active" data-nav>Notes</a>
+                <a href="https://github.com/Battingchart300" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm nav-cta">GitHub</a>
+            </nav>
+
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ═══════════ NOTES PAGE ═══════════ -->
+    <section id="notes" style="padding-top: calc(var(--header-height) + 40px);">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Notes</span>
+                <h2 class="section-title">Notes.</h2>
+                <div class="section-divider"></div>
+                <p class="section-sub">
+                    Short notes on how I built things and what I learned along the way.
+                </p>
+            </div>
+
+            <div class="notes-empty reveal">
+                No notes yet — the first one is coming.
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════ FOOTER ═══════════ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">PTS <span>✦</span></div>
+                    <div class="full-name">BattingChart300 — Portfolio</div>
+                    <div class="tagline">Python. Docker. Local AI.</div>
+                </div>
+                <div class="footer-col">
+                    <h5>Navigate</h5>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="what-i-do.html">What I Do</a>
+                    <a href="projects.html">Projects</a>
+                    <a href="links.html">Links</a>
+                    <a href="notes.html">Notes</a>
+                </div>
+                <div class="footer-col">
+                    <h5>Connect</h5>
+                    <a href="https://github.com/Battingchart300" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a href="https://huggingface.co/Battingchart300" target="_blank" rel="noopener noreferrer">Hugging Face</a>
+                    <a href="https://x.com/BattingChart300" target="_blank" rel="noopener noreferrer">X / Twitter</a>
+                    <a href="https://www.reddit.com/user/BattingChart300/" target="_blank" rel="noopener noreferrer">Reddit</a>
+                    <a href="mailto:BattingChart300-portfolio@hotmail.com">Email</a>
+                </div>
+                <div class="footer-col">
+                    <h5>Demos</h5>
+                    <a href="https://huggingface.co/spaces/Battingchart300/jarvis-PTS-comporatione-demo" target="_blank" rel="noopener noreferrer"><span class="status-dot" data-space="jarvis-PTS-comporatione-demo"></span>JARVIS demo</a>
+                    <a href="https://huggingface.co/spaces/Battingchart300/python-data-cleaner" target="_blank" rel="noopener noreferrer"><span class="status-dot" data-space="python-data-cleaner"></span>Data Cleaner demo</a>
+                    <a href="https://huggingface.co/spaces/Battingchart300/dockerfile-generator" target="_blank" rel="noopener noreferrer"><span class="status-dot" data-space="dockerfile-generator"></span>Dockerfile Generator</a>
+                    <a href="https://huggingface.co/spaces/Battingchart300/html-extractor" target="_blank" rel="noopener noreferrer"><span class="status-dot" data-space="html-extractor"></span>HTML Extractor</a>
+                    <a href="https://huggingface.co/datasets/Battingchart300/python-bug-fixes" target="_blank" rel="noopener noreferrer">python-bug-fixes dataset</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 BattingChart300 — portfolio. PTS web v3.0 · November 2026. Plain HTML, no tracking.</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

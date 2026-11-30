@@ -1228,3 +1228,148 @@ section {
 .topics-tags a.tech-tag:hover {
     background: rgba(74, 158, 255, 0.2);
 }
+
+/* ───────────── PCB MOTIF IN HERO (#12) ───────────── */
+.hero-pcb {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+.hero .container {
+    position: relative;
+    z-index: 1;
+}
+
+/* ───────────── SIGNATURE DIVIDER — RESISTOR (#19) ───────────── */
+.section-divider {
+    width: 140px;
+    height: 24px;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='24' viewBox='0 0 140 24'%3E%3Cpath d='M2 12 H42 L48 5 L56 19 L64 5 L72 19 L80 5 L88 19 L94 12 H138' fill='none' stroke='%234a9eff' stroke-width='2'/%3E%3Ccircle cx='2' cy='12' r='2.5' fill='%234a9eff'/%3E%3Ccircle cx='138' cy='12' r='2.5' fill='%234a9eff'/%3E%3C/svg%3E") center / contain no-repeat;
+    opacity: 0.65;
+    margin: 16px 0 20px;
+    border-radius: 0;
+}
+
+/* ───────────── PROJECT FILTER (#4) ───────────── */
+.project-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 32px;
+}
+.filter-btn {
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
+    padding: 8px 16px;
+    border-radius: 999px;
+    border: 1px solid var(--border-subtle);
+    background: var(--bg-card);
+    color: var(--text-secondary);
+    cursor: pointer;
+    transition: all var(--transition);
+}
+.filter-btn:hover {
+    border-color: var(--accent);
+    color: var(--text-primary);
+}
+.filter-btn.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+}
+
+/* ───────────── PROJECT ARCHIVE TREE (#8) ───────────── */
+.project-archive {
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius);
+    padding: 28px;
+}
+.archive-search {
+    width: 100%;
+    font-family: var(--font-mono);
+    font-size: 0.95rem;
+    color: var(--text-primary);
+    background: var(--bg-primary);
+    border: 1px solid var(--border-subtle);
+    border-radius: 8px;
+    padding: 10px 14px;
+    margin-bottom: 20px;
+    outline: none;
+}
+.archive-search:focus {
+    border-color: var(--accent);
+}
+.tree-folder {
+    margin-bottom: 8px;
+}
+.tree-folder summary {
+    font-family: var(--font-mono);
+    font-size: 0.95rem;
+    color: var(--accent);
+    cursor: pointer;
+    padding: 4px 0;
+    list-style-position: inside;
+}
+.tree-count {
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+}
+.tree-items {
+    list-style: none;
+    padding: 4px 0 8px 28px;
+    margin: 0;
+}
+.tree-item {
+    font-family: var(--font-mono);
+    font-size: 0.9rem;
+    padding: 3px 0;
+}
+.tree-item a {
+    color: var(--text-secondary);
+    text-decoration: none;
+}
+.tree-item a:hover {
+    color: var(--accent);
+}
+.tree-empty {
+    color: var(--text-secondary);
+    font-family: var(--font-mono);
+    font-size: 0.9rem;
+    margin: 12px 0 0;
+}
+
+/* ───────────── LIVE STATUS DOTS (#10) ───────────── */
+.status-dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--text-secondary);
+    opacity: 0.5;
+    margin-right: 7px;
+    vertical-align: 1px;
+}
+.status-dot.on {
+    background: #2ecc71;
+    opacity: 1;
+    box-shadow: 0 0 6px rgba(46, 204, 113, 0.6);
+}
+.status-dot.off {
+    background: #e74c3c;
+    opacity: 1;
+}
+
+/* ───────────── NOTES PAGE (#6) ───────────── */
+.notes-empty {
+    color: var(--text-secondary);
+    font-family: var(--font-mono);
+    font-size: 0.95rem;
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius);
+    padding: 28px;
+    text-align: center;
+}

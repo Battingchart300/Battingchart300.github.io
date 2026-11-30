@@ -88,11 +88,62 @@
     const setHfNum = function(id, v) { const el = document.getElementById(id); if (el) el.textContent = v; };
     fetch('https://huggingface.co/api/spaces?author=Battingchart300')
         .then(function(r) { if (!r.ok) throw new Error('HF API ' + r.status); return r.json(); })
-        .then(function(spaces) { setHfNum('stat-spaces', spaces.length); })
-        .catch(function() { /* keep baked-in fallback number */ });
+        .then(function(spaces) {
+            setHfNum('stat-spaces', spaces.length);
+            // ─── LIVE STATUS DOTS (#10) ───
+            const statusById = {};
+            spaces.forEach(function(s) {
+                const name = (s.id || '').split('/').pop();
+                statusById[name] = (s.runtime && s.runtime.stage) || '';
+            });
+            document.querySelectorAll('.status-dot').forEach(function(dot) {
+                const stage = statusById[dot.getAttribute('data-space')];
+                if (stage === 'RUNNING') dot.classList.add('on');
+                else if (stage) dot.classList.add('off');
+            });
+        })
+        .catch(function() { /* keep baked-in fallback number, dots stay grey = unknown */ });
     fetch('https://huggingface.co/api/datasets?author=Battingchart300')
         .then(function(r) { if (!r.ok) throw new Error('HF API ' + r.status); return r.json(); })
         .then(function(datasets) { setHfNum('stat-datasets', datasets.length); })
         .catch(function() { /* keep baked-in fallback number */ });
+
+    // ─── PROJECT FILTER (#4) ───
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const projectCards = document.querySelectorAll('.projects-page-grid .project-card');
+    if (filterBtns.length && projectCards.length) {
+        filterBtns.forEach(function(btn) {
+            btn.addEventListener('click', function() {
+                filterBtns.forEach(function(b) { b.classList.remove('active'); });
+                btn.classList.add('active');
+                const f = btn.getAttribute('data-filter');
+                projectCards.forEach(function(card) {
+                    card.style.display = (f === 'all' || card.getAttribute('data-type') === f) ? '' : 'none';
+                });
+            });
+        });
+    }
+
+    // ─── PROJECT ARCHIVE SEARCH (#8) ───
+    const archiveSearch = document.getElementById('archive-search');
+    const archiveEmpty = document.getElementById('archive-empty');
+    if (archiveSearch) {
+        archiveSearch.addEventListener('input', function() {
+            const q = archiveSearch.value.trim().toLowerCase();
+            let anyVisible = false;
+            document.querySelectorAll('.tree-folder').forEach(function(folder) {
+                let folderHasMatch = false;
+                folder.querySelectorAll('.tree-item').forEach(function(item) {
+                    const match = !q || item.textContent.toLowerCase().indexOf(q) !== -1;
+                    item.style.display = match ? '' : 'none';
+                    if (match) folderHasMatch = true;
+                });
+                folder.style.display = folderHasMatch ? '' : 'none';
+                if (q) folder.open = folderHasMatch;
+                if (folderHasMatch) anyVisible = true;
+            });
+            if (archiveEmpty) archiveEmpty.hidden = anyVisible;
+        });
+    }
 
 })();
