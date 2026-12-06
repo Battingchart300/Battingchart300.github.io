@@ -91,8 +91,7 @@ h2 {
 .section-label {
     font-size: 0.75rem;
     font-weight: 600;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
+    letter-spacing: 0.02em;
     color: var(--accent);
     margin-bottom: 12px;
     display: inline-block;
@@ -100,7 +99,7 @@ h2 {
 
 .section-title {
     font-size: clamp(2rem, 4vw, 3.2rem);
-    font-weight: 700;
+    font-weight: 500;
     line-height: 1.15;
     letter-spacing: -0.02em;
     margin-bottom: 16px;
@@ -126,14 +125,14 @@ h2 {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    padding: 14px 32px;
-    border-radius: 50px;
+    padding: 16px 32px;
+    border-radius: 10px;
     font-family: var(--font);
     font-size: 0.95rem;
     font-weight: 600;
     border: none;
     cursor: pointer;
-    transition: all var(--transition);
+    transition: background-color var(--transition), border-color var(--transition), color var(--transition), transform var(--transition), box-shadow var(--transition);
     text-decoration: none;
     gap: 8px;
     letter-spacing: 0.01em;
@@ -185,7 +184,7 @@ h2 {
 }
 
 .btn-sm {
-    padding: 10px 24px;
+    padding: 12px 24px;
     font-size: 0.85rem;
 }
 
@@ -217,7 +216,7 @@ h2 {
     display: flex;
     align-items: center;
     gap: 12px;
-    font-weight: 700;
+    font-weight: 600;
     font-size: 1.3rem;
     letter-spacing: -0.02em;
 }
@@ -296,7 +295,7 @@ h2 {
     height: 2px;
     background: var(--text-primary);
     border-radius: 4px;
-    transition: all var(--transition);
+    transition: transform var(--transition), opacity var(--transition), background-color var(--transition);
     transform-origin: center;
 }
 .hamburger.open span:nth-child(1) {
@@ -362,16 +361,10 @@ h2 {
 
 .hero-content h1 {
     font-size: clamp(2.8rem, 7vw, 5rem);
-    font-weight: 800;
+    font-weight: 600;
     line-height: 1.05;
     letter-spacing: -0.03em;
     margin-bottom: 20px;
-    overflow-wrap: anywhere;
-}
-.hero-content h1 .highlight {
-    color: var(--accent);
-    font-family: var(--font-mono);
-    letter-spacing: -0.01em;
 }
 .hero-content p {
     font-size: 1.15rem;
@@ -410,6 +403,10 @@ h2 {
     }
     .hero-visual {
         order: -1;
+    }
+    .hero-logo {
+        width: 200px;
+        height: 200px;
     }
 }
 
@@ -462,7 +459,7 @@ section {
     border-radius: var(--radius);
     padding: 32px 28px;
     border: 1px solid var(--border-subtle);
-    transition: all var(--transition);
+    transition: background-color var(--transition), border-color var(--transition), transform var(--transition);
     cursor: default;
     position: relative;
     overflow: hidden;
@@ -515,11 +512,10 @@ section {
     color: var(--accent);
     display: inline-flex;
     align-items: center;
-    gap: 6px;
-    transition: gap var(--transition);
+    gap: 8px;
+    transition: color var(--transition);
 }
 .service-card .learn-link:hover {
-    gap: 12px;
     color: #6ab0ff;
 }
 
@@ -535,7 +531,7 @@ section {
     border-radius: var(--radius);
     padding: 32px 28px;
     border: 1px solid var(--border-subtle);
-    transition: all var(--transition);
+    transition: background-color var(--transition), border-color var(--transition), transform var(--transition);
     cursor: default;
 }
 .project-card:hover {
@@ -543,18 +539,21 @@ section {
     border-color: rgba(74, 158, 255, 0.2);
     transform: translateY(-4px);
 }
+.project-card:first-child {
+    background: var(--bg-card-hover);
+    border-color: rgba(74, 158, 255, 0.2);
+}
 
 .project-card .badge {
     display: inline-block;
     font-size: 0.7rem;
     font-weight: 600;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    padding: 4px 14px;
-    border-radius: 50px;
+    letter-spacing: 0.02em;
+    padding: 4px 16px;
+    border-radius: 8px;
     background: rgba(74, 158, 255, 0.12);
     color: var(--accent);
-    margin-bottom: 14px;
+    margin-bottom: 16px;
 }
 .project-card .badge.dev {
     background: rgba(255, 193, 7, 0.12);
@@ -566,19 +565,19 @@ section {
 }
 .project-card h3 {
     font-size: 1.3rem;
-    font-weight: 700;
-    margin-bottom: 6px;
+    font-weight: 500;
+    margin-bottom: 8px;
 }
 .project-card .project-category {
     font-size: 0.8rem;
     color: var(--text-muted);
-    margin-bottom: 10px;
+    margin-bottom: 12px;
 }
 .project-card p {
     font-size: 0.9rem;
     color: var(--text-secondary);
     line-height: 1.6;
-    margin-bottom: 18px;
+    margin-bottom: 20px;
 }
 .project-card .btn {
     padding: 8px 20px;
@@ -597,7 +596,7 @@ section {
     border-radius: var(--radius);
     padding: 28px 24px;
     border: 1px solid var(--border-subtle);
-    transition: all var(--transition);
+    transition: background-color var(--transition), border-color var(--transition);
 }
 .value-item:hover {
     border-color: rgba(74, 158, 255, 0.15);
@@ -605,7 +604,7 @@ section {
 }
 .value-item .num {
     font-size: 2rem;
-    font-weight: 700;
+    font-weight: 600;
     color: var(--accent);
     opacity: 0.3;
     margin-bottom: 8px;
@@ -637,7 +636,7 @@ section {
 }
 .cta-inner h2 {
     font-size: clamp(2rem, 4vw, 3rem);
-    font-weight: 700;
+    font-weight: 500;
     letter-spacing: -0.02em;
     margin-bottom: 12px;
 }
@@ -714,7 +713,7 @@ section {
     border-radius: var(--radius);
     padding: 32px 28px;
     border: 1px solid var(--border-subtle);
-    transition: all var(--transition);
+    transition: background-color var(--transition), border-color var(--transition);
 }
 .service-detail-card:hover {
     border-color: rgba(74, 158, 255, 0.15);
@@ -789,7 +788,7 @@ section {
 }
 .contact-box h2 {
     font-size: 1.8rem;
-    font-weight: 700;
+    font-weight: 500;
     margin-bottom: 8px;
 }
 .contact-box p {
@@ -819,7 +818,7 @@ section {
     }
     .contact-box .email-display {
         font-size: 0.9rem;
-        padding: 10px 16px;
+        padding: 12px 16px;
     }
 }
 
@@ -847,15 +846,13 @@ section {
 .footer-brand .full-name {
     font-size: 0.75rem;
     color: var(--text-muted);
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
+    letter-spacing: 0.01em;
     margin-top: 4px;
 }
 .footer-col h5 {
     font-size: 0.8rem;
     font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
+    letter-spacing: 0.02em;
     color: var(--text-muted);
     margin-bottom: 12px;
 }
@@ -987,8 +984,8 @@ section {
     flex-shrink: 0;
 }
 .hero-logo {
-    width: 80px;
-    height: 80px;
+    width: 320px;
+    height: 320px;
     border-radius: 50%;
 }
 .team-card .avatar-img {
@@ -1046,15 +1043,14 @@ section {
 }
 .stat-num {
     font-size: 1.9rem;
-    font-weight: 800;
+    font-weight: 600;
     line-height: 1.1;
     letter-spacing: -0.02em;
 }
 .stat-label {
     font-size: 0.8rem;
     color: var(--text-muted);
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
+    letter-spacing: 0.02em;
 }
 .stats-expand {
     font-size: 0.9rem;
@@ -1083,8 +1079,7 @@ section {
 }
 .stats-table th {
     font-size: 0.75rem;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
+    letter-spacing: 0.02em;
     color: var(--text-muted);
 }
 .stats-table tbody tr:last-child td {
@@ -1094,7 +1089,7 @@ section {
     font-weight: 600;
 }
 .stats-note {
-    padding: 14px 20px;
+    padding: 16px 20px;
     font-size: 0.82rem;
     color: var(--text-muted);
     border-top: 1px solid var(--border-subtle);
@@ -1161,7 +1156,7 @@ section {
     border-radius: var(--radius);
     padding: 28px 32px;
     display: grid;
-    gap: 18px;
+    gap: 20px;
 }
 .now-row {
     display: grid;
@@ -1170,9 +1165,8 @@ section {
 }
 .now-label {
     font-size: 0.8rem;
-    font-weight: 700;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
+    font-weight: 600;
+    letter-spacing: 0.02em;
     color: var(--accent);
     padding-top: 3px;
 }
@@ -1193,7 +1187,7 @@ section {
     padding: 0;
     margin: 0;
     display: grid;
-    gap: 14px;
+    gap: 16px;
 }
 .news-list li {
     display: flex;
@@ -1256,19 +1250,19 @@ section {
 .project-filters {
     display: flex;
     flex-wrap: wrap;
-    gap: 10px;
+    gap: 12px;
     margin-bottom: 32px;
 }
 .filter-btn {
     font-family: var(--font-mono);
     font-size: 0.85rem;
     padding: 8px 16px;
-    border-radius: 999px;
+    border-radius: 8px;
     border: 1px solid var(--border-subtle);
     background: var(--bg-card);
     color: var(--text-secondary);
     cursor: pointer;
-    transition: all var(--transition);
+    transition: background-color var(--transition), border-color var(--transition), color var(--transition);
 }
 .filter-btn:hover {
     border-color: var(--accent);
@@ -1295,7 +1289,7 @@ section {
     background: var(--bg-primary);
     border: 1px solid var(--border-subtle);
     border-radius: 8px;
-    padding: 10px 14px;
+    padding: 12px 16px;
     margin-bottom: 20px;
     outline: none;
 }

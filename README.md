@@ -11,3 +11,5 @@ Personal portfolio site — PTS design, plain HTML/CSS/JS, no tracking.
 Live: https://battingchart300.github.io/
 
 Logo: `pts-profile-1000.png` (PTS + BattingChart300 profile picture).
+
+Made by PTS6845 — https://battingchart300.github.io/
