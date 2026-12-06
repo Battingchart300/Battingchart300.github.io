@@ -84,6 +84,25 @@
             .catch(function() { /* keep baked-in fallback numbers */ });
     }
 
+    // ─── CONVERTOR-APP DOWNLOADS (live) ───
+    // Total .exe downloads across all releases; baked-in number (7) stays on failure.
+    const dlEl = document.getElementById('convertor-downloads');
+    const dlStat = document.getElementById('stat-downloads');
+    if (dlEl || dlStat) {
+        fetch('https://api.github.com/repos/Battingchart300/CONVERTOR-APP/releases?per_page=100')
+            .then(function(r) { if (!r.ok) throw new Error('GitHub API ' + r.status); return r.json(); })
+            .then(function(releases) {
+                const total = releases.reduce(function(sum, rel) {
+                    return sum + (rel.assets || []).reduce(function(s, a) {
+                        return s + ((a.name || '').toLowerCase().endsWith('.exe') ? (a.download_count || 0) : 0);
+                    }, 0);
+                }, 0);
+                if (dlEl) dlEl.textContent = total;
+                if (dlStat) dlStat.textContent = total;
+            })
+            .catch(function() { /* keep baked-in fallback number */ });
+    }
+
     // ─── HUGGING FACE STATS (live) ───
     const setHfNum = function(id, v) { const el = document.getElementById(id); if (el) el.textContent = v; };
     fetch('https://huggingface.co/api/spaces?author=Battingchart300')

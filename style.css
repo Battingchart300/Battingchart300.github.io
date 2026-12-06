@@ -227,8 +227,7 @@ h2 {
     font-size: 0.65rem;
     font-weight: 400;
     color: var(--text-muted);
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
+    letter-spacing: 0.02em;
     display: none;
 }
 @media (min-width: 600px) {
@@ -284,7 +283,7 @@ h2 {
 .hamburger {
     display: none;
     flex-direction: column;
-    gap: 5px;
+    gap: 4px;
     background: none;
     border: none;
     cursor: pointer;
@@ -727,7 +726,7 @@ section {
 .service-detail-card h3 {
     font-size: 1.1rem;
     font-weight: 600;
-    margin-bottom: 6px;
+    margin-bottom: 8px;
 }
 .service-detail-card p {
     font-size: 0.9rem;
@@ -738,7 +737,7 @@ section {
 .service-detail-card ul {
     list-style: none;
     padding: 0;
-    margin-bottom: 18px;
+    margin-bottom: 16px;
 }
 .service-detail-card ul li {
     font-size: 0.85rem;
@@ -950,7 +949,7 @@ section {
 
 .inline-icon {
     display: inline-block;
-    margin-right: 6px;
+    margin-right: 8px;
 }
 
 /* ───────────── RESPONSIVE FINE-TUNE ───────────── */
@@ -1111,7 +1110,7 @@ section {
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
-    margin-bottom: 18px;
+    margin-bottom: 16px;
 }
 .tech-tag {
     font-size: 0.72rem;
@@ -1168,7 +1167,7 @@ section {
     font-weight: 600;
     letter-spacing: 0.02em;
     color: var(--accent);
-    padding-top: 3px;
+    padding-top: 4px;
 }
 .now-row p {
     color: var(--text-secondary);
@@ -1319,7 +1318,7 @@ section {
 .tree-item {
     font-family: var(--font-mono);
     font-size: 0.9rem;
-    padding: 3px 0;
+    padding: 4px 0;
 }
 .tree-item a {
     color: var(--text-secondary);
@@ -1343,7 +1342,7 @@ section {
     border-radius: 50%;
     background: var(--text-secondary);
     opacity: 0.5;
-    margin-right: 7px;
+    margin-right: 8px;
     vertical-align: 1px;
 }
 .status-dot.on {
