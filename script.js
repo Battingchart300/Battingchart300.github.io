@@ -85,7 +85,7 @@
     }
 
     // ─── CONVERTOR-APP DOWNLOADS (live) ───
-    // Total .exe downloads across all releases; baked-in number (7) stays on failure.
+    // Total .exe downloads across all releases; baked-in fallback stays on failure.
     const dlEl = document.getElementById('convertor-downloads');
     const dlStat = document.getElementById('stat-downloads');
     if (dlEl || dlStat) {

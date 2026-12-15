@@ -141,12 +141,12 @@ h2 {
 .btn-primary {
     background: var(--accent);
     color: #fff;
-    box-shadow: 0 4px 20px rgba(74, 158, 255, 0.25);
+    box-shadow: none;
 }
 .btn-primary:hover {
     background: #3a8aee;
     transform: translateY(-2px);
-    box-shadow: 0 8px 30px rgba(74, 158, 255, 0.35);
+    box-shadow: none;
     color: #fff;
 }
 
@@ -425,11 +425,11 @@ h2 {
 
 /* ───────────── SECTIONS COMMON ───────────── */
 section {
-    padding: 80px 0;
+    padding: 64px 0;
 }
 
 .section-header {
-    margin-bottom: 48px;
+    margin-bottom: 36px;
 }
 .section-header .section-title {
     margin-bottom: 12px;
@@ -449,7 +449,7 @@ section {
 /* ───────────── WHAT WE DO ───────────── */
 .services-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 24px;
 }
 
@@ -521,7 +521,7 @@ section {
 /* ───────────── FEATURED PROJECTS ───────────── */
 .projects-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 28px;
 }
 
@@ -649,8 +649,8 @@ section {
 /* ───────────── ABOUT PAGE ───────────── */
 .about-grid {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 48px;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 40px;
     margin-top: 16px;
 }
 .about-grid .content p {
@@ -763,7 +763,7 @@ section {
 /* ───────────── PROJECTS PAGE ───────────── */
 .projects-page-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 28px;
 }
 
@@ -772,7 +772,7 @@ section {
     padding: 60px 0 80px;
 }
 .contact-box {
-    max-width: 580px;
+    max-width: 760px;
     margin: 0 auto;
     background: var(--bg-card);
     border-radius: var(--radius-lg);
@@ -1348,7 +1348,7 @@ section {
 .status-dot.on {
     background: #2ecc71;
     opacity: 1;
-    box-shadow: 0 0 6px rgba(46, 204, 113, 0.6);
+    box-shadow: none;
 }
 .status-dot.off {
     background: #e74c3c;
@@ -1365,4 +1365,74 @@ section {
     border-radius: var(--radius);
     padding: 28px;
     text-align: center;
+}
+
+
+/* ───────────── CEO POLISH PASS (2026-12-15, local) ───────────── */
+.stack-list {
+    margin: 24px 0 0;
+    text-align: left;
+    border-top: 1px solid var(--border-subtle);
+}
+.stack-list div {
+    display: grid;
+    grid-template-columns: 72px 1fr;
+    gap: 16px;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--border-subtle);
+}
+.stack-list dt {
+    color: var(--accent);
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+.stack-list dd {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+.profile-links {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin: 28px 0 24px;
+}
+.profile-links .btn {
+    min-width: 0;
+    justify-content: center;
+}
+.email-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+.email-row span {
+    font-family: var(--font-mono);
+    font-size: 1rem;
+    word-break: break-all;
+}
+.copy-feedback {
+    min-height: 1.2em;
+    margin: 12px 0 0;
+    font-size: 0.85rem;
+}
+@media (max-width: 900px) {
+    .services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+@media (max-width: 700px) {
+    .projects-grid,
+    .projects-page-grid,
+    .profile-links {
+        grid-template-columns: 1fr;
+    }
+}
+@media (max-width: 600px) {
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
 }
